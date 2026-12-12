@@ -23,11 +23,11 @@ Most music collaboration still happens by trading files back and forth over chat
 
 I work across the whole product, from the database and sign-in to the audio features and the screens people actually use, and I handle the releases to the App Store and the web and desktop apps. A few of the harder pieces:
 
-- A real audio engine on a phone, with low-latency recording, monitoring and playback that stays in time.
-- Keeping one product consistent across iPhone, web and desktop without three separate codebases drifting apart.
+- A Studio with low-latency recording, monitoring and playback that stays in time, built on the Web Audio API with native audio work underneath where it needs to be faster.
+- One product across iPhone, web and desktop from a single web codebase, wrapped with Capacitor on mobile and Electron on the desktop, so the three never drift apart.
 - Security at the data layer, so every person only ever sees the projects and messages they are allowed to.
-- Shipping continuously, with App Store releases, over-the-air updates, and a signed desktop app that updates itself.
+- The AI pieces: stems get separated, named and analysed automatically, with the heavy work handled by background workers rather than blocking the app.
 
-On the infrastructure side, Cloudflare carries a lot of the weight. The apps and assets are served through it, and the live audio and video calls relay through Cloudflare's network so people in different places stay connected without a central bottleneck.
+On the infrastructure side, every stem and every render is stored on Cloudflare R2, which keeps file delivery fast wherever someone is. The realtime data and sign-in sit on Supabase, live video sessions run over LiveKit, and the API and the audio workers run as separate services so a slow job never freezes the app.
 
 See it live at https://dizko.ai.
