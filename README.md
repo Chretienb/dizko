@@ -8,6 +8,7 @@ An AI music collaboration platform where artists create, collaborate and release
 
 Website: https://dizko.ai
 Web app: https://app.dizko.ai
+App Store: https://apps.apple.com/us/app/dizko-music-maker-collab/id6828260557
 
 I am a co-founder and work on the engineering.
 
