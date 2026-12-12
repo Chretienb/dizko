@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://raw.githubusercontent.com/Chretienb/dizko/main/assets/dizko-logo-light.png" alt="dizko" width="110">
+</div>
+
 # dizko
 
 An AI music collaboration platform where artists create, collaborate and release music together. It runs on iPhone, the web and desktop.
@@ -23,5 +27,7 @@ I work across the whole product, from the database and sign-in to the audio feat
 - Keeping one product consistent across iPhone, web and desktop without three separate codebases drifting apart.
 - Security at the data layer, so every person only ever sees the projects and messages they are allowed to.
 - Shipping continuously, with App Store releases, over-the-air updates, and a signed desktop app that updates itself.
+
+On the infrastructure side, Cloudflare carries a lot of the weight. The apps and assets are served through it, and the live audio and video calls relay through Cloudflare's network so people in different places stay connected without a central bottleneck.
 
 See it live at https://dizko.ai.
